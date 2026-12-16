@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
 s.name = 'CS_iOS_SDK'
-s.version = '4.54.0-alpha.9'
+s.version = '4.54.0-alpha.10'
 s.summary = 'Contentsquare UX SDK for iOS'
 s.homepage = 'https://docs.contentsquare.com/ios'
 s.author = { 'Romain Bouic' => 'romain.bouic@contentsquare.com' }
@@ -27,9 +27,9 @@ s.platform = :ios
 s.swift_version = '5.1'
 s.ios.deployment_target = '13.0'
     s.ios.vendored_frameworks = 'ContentsquareModule.xcframework'
-s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_SDK_DYNAMIC/releases/download/4.54.0-alpha.9/ContentsquareModulePodDynamic.xcframework.zip' }
+s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_SDK_DYNAMIC/releases/download/4.54.0-alpha.10/ContentsquareModulePodDynamic.xcframework.zip', :sha256 => 'c6f131a8f7966442058ea4e9eefba12de849c30f595d72e8700f87e2df0d78dc' }
 s.dependency 'CSSwiftProtobuf', '1.33.3'
-s.dependency 'CSCrashReporter', '1.0.1'
+s.dependency 'CSCrashReporter', '1.0.3'
 s.dependency 'ContentsquareCore', '0.2.5'
-s.dependency 'ContentsquareUICore', '0.2.1'
+s.dependency 'ContentsquareUICore', '0.3.1'
 end
