@@ -26,15 +26,15 @@ let package = Package(
          .package(
              name: "CSCrashReporter",
              url: "https://github.com/ContentSquare/CS_iOS_CrashReporter.git",
-             .exact("1.0.3")),
+             .exact("1.0.1")),
          .package(
              name: "ContentsquareCore",
              url: "https://github.com/ContentSquare/apple-core-sdk.git",
-             .exact("0.2.5")),
+             .exact("0.2.4")),
          .package(
              name: "ContentsquareUICore",
              url: "https://github.com/contentsquare/ios-ui-core-sdk.git",
-             .exact("0.3.1")),
+             .exact("0.2.1")),
      ],
      targets: [
          // binaryTarget doesn't support dependency, use a wrapper to fix this.
@@ -55,7 +55,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareModule",
-            url: "https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.54.0-rc.4/ContentsquareModuleSwiftPackageDynamic.xcframework.zip",
-            checksum: "3331377748a5cb5b077b46ce974c7f2faa0b6c1bbad550aa35b3a5ebb6643949"),
+            url: "https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.54.0-rc.7/ContentsquareModuleSwiftPackageDynamic.xcframework.zip",
+            checksum: "9d1ee4366ebaaeb0f95d090550c52259ea377f226dea526841b8c7ac7b0055e9"),
     ]
 )
